@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#111827;line-height:1.55}
+a{text-decoration:none}.container{max-width:1180px;margin:0 auto;padding:0 18px}
+header{background:linear-gradient(135deg,#111827,#1f2937);color:#fff;padding:42px 0}
+.hero h1{margin:0 0 12px;font-size:2.2rem}.hero p{max-width:850px;color:#e5e7eb}
+.top-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tag{background:rgba(255,255,255,.14);color:#fff;padding:8px 12px;border-radius:999px;font-size:.85rem}
+.btn{display:inline-block;padding:12px 18px;border-radius:12px;font-weight:700}
+.btn-primary{background:#f59e0b;color:#111827}.btn-secondary{background:#fff;color:#111827}
+.btn-dark{background:#111827;color:#fff}.btn-light{background:#e5e7eb;color:#111827}
+.actions,.action-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+main{padding:30px 0 60px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card,.panel,.mvp-card,.ad-box,.sponsor-box,.email-box,.affiliate-box,.social-box,.footer-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.08);padding:22px}
+.section-title{margin:30px 0 18px;font-size:1.7rem}.pill{display:inline-block;margin-right:6px;margin-bottom:8px;padding:6px 10px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:.8rem;font-weight:700}
+.price{font-size:1.3rem;font-weight:700;margin:12px 0}.mini-list{padding-left:18px;margin-top:10px;color:#374151}
+input,textarea,select{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #d1d5db;margin-bottom:12px;font-size:1rem}
+.ad-slot{border:2px dashed #cbd5e1;border-radius:14px;padding:18px;text-align:center;color:#64748b;background:#f8fafc;margin-top:12px}
+.notice{font-size:.88rem;color:#6b7280;margin-top:10px}.social-links a,.footer-links a{margin-right:10px;color:#1d4ed8;font-weight:700}
+.sample-img{width:100%;border-radius:14px;border:1px solid #e5e7eb;background:#fafafa}
+code.inline{background:#eef2ff;padding:2px 6px;border-radius:6px}
+@media(max-width:980px){.grid,.grid-2{grid-template-columns:1fr}}
